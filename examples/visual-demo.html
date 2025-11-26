@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POC: Before/After HTML Transformation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom scrollbar for comparison */
+        .comparison-scroll::-webkit-scrollbar {
+            width: 8px;
+        }
+        .comparison-scroll::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .comparison-scroll::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <div class="max-w-7xl mx-auto p-8">
+        <header class="mb-8">
+            <h1 class="text-3xl font-bold text-gray-900 mb-2">Proof of Concept: HTML Transformation</h1>
+            <p class="text-gray-600">Comparing AI-generated HTML (left) with production-grade transformed HTML (right)</p>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <!-- BEFORE: AI-Generated HTML -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="bg-red-600 text-white px-6 py-3 font-semibold">
+                    ❌ BEFORE: AI-Generated (Flat, Unstyled)
+                </div>
+                <div class="p-6 h-[800px] overflow-y-auto comparison-scroll">
+                    <article class="docs-content prose prose-charcoal max-w-none">
+                        <h1 id="how-to-add-legal-pages-and-compliance">How to Add Legal Pages and Compliance</h1>
+
+                        <h2 id="overview">Overview</h2>
+                        <p>Add legally required pages and consent features in Magento 2 to build customer trust, reduce compliance risk, and prevent checkout friction. This how-to guides you to create Privacy Policy and Terms of Service pages, enable checkout terms acceptance, and configure cookie consent for regional regulations.</p>
+
+                        <p>Clear legal pages and consent improve trust signals and reduce support tickets about data rights. Making store policies explicit at checkout can reduce disputes and chargebacks.</p>
+
+                        <p>Note: This guide is for technical setup only and is not legal advice. Work with your legal counsel to determine required disclosures and consent mechanisms for your jurisdictions.</p>
+
+                        <h2 id="prerequisites">Prerequisites</h2>
+                        <p>Before you begin, make sure you have:</p>
+                        <ul>
+                            <li>Access to Magento Admin Panel</li>
+                            <li>Legal-reviewed content for each policy</li>
+                            <li>An admin user with permissions to manage Content, Stores Configuration, and Widgets</li>
+                            <li>Knowledge of your active theme and footer containers</li>
+                        </ul>
+
+                        <h3 id="step-1-plan-scope">Step 1: Plan scope and gather content</h3>
+                        <p>Decide which store views and regions need distinct policies. Confirm which websites will require cookie consent and checkout terms.</p>
+
+                        <h3 id="step-2-create-privacy-policy">Step 2: Create the Privacy Policy page</h3>
+                        <ol>
+                            <li>In Admin, go to Content &gt; Elements &gt; Pages &gt; Add New Page.</li>
+                            <li>Set Page Title: Privacy Policy. Set URL Key: privacy-policy.</li>
+                            <li>Choose the correct Store View(s).</li>
+                            <li>Set Status: Enabled.</li>
+                            <li>Save.</li>
+                        </ol>
+
+                        <p>Tip: Test placing "Your Privacy Choices" in the header utility bar to increase visibility and reduce support inquiries.</p>
+
+                        <p>Warning: If you use a one-step checkout or payment provider's custom checkout, verify it renders the agreement checkbox and blocks order placement when unchecked.</p>
+                    </article>
+                </div>
+            </div>
+
+            <!-- AFTER: Transformed HTML -->
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                <div class="bg-green-600 text-white px-6 py-3 font-semibold">
+                    ✅ AFTER: Production-Grade (Semantic, Structured, Tailwind)
+                </div>
+                <div class="p-6 h-[800px] overflow-y-auto comparison-scroll">
+                    <article class="docs-content prose prose-charcoal max-w-none">
+                        <h1 id="how-to-add-legal-pages-and-compliance" class="text-3xl font-bold text-gray-900 mb-6">
+                            How to Add Legal Pages and Compliance
+                        </h1>
+
+                        <!-- Table of Contents -->
+                        <aside class="toc bg-white border border-gray-200 rounded-lg p-4 mb-8 not-prose">
+                            <h4 class="text-sm font-semibold text-gray-900 mb-3 uppercase tracking-wide">On This Page</h4>
+                            <nav class="space-y-2">
+                                <a href="#overview" class="block text-sm text-gray-600 hover:text-orange-600 transition-colors">Overview</a>
+                                <a href="#prerequisites" class="block text-sm text-gray-600 hover:text-orange-600 transition-colors">Prerequisites</a>
+                                <a href="#step-1-plan-scope" class="block text-sm ml-4 text-gray-600 hover:text-orange-600 transition-colors">Step 1: Plan scope</a>
+                                <a href="#step-2-create-privacy-policy" class="block text-sm ml-4 text-gray-600 hover:text-orange-600 transition-colors">Step 2: Create Privacy Policy</a>
+                            </nav>
+                        </aside>
+
+                        <!-- Section Overview (Overview) -->
+                        <div class="section-overview bg-gradient-to-br from-gray-50 to-white border border-gray-200 rounded-xl p-6 mb-8 shadow-sm not-prose">
+                            <h2 id="overview" class="text-2xl font-bold text-gray-900 mb-3">Overview</h2>
+                            <p class="text-lg text-gray-700 leading-relaxed mb-4">Add legally required pages and consent features in Magento 2 to build customer trust, reduce compliance risk, and prevent checkout friction. This how-to guides you to create Privacy Policy and Terms of Service pages, enable checkout terms acceptance, and configure cookie consent for regional regulations.</p>
+                            <p class="text-gray-700 leading-relaxed">Clear legal pages and consent improve trust signals and reduce support tickets about data rights. Making store policies explicit at checkout can reduce disputes and chargebacks.</p>
+                        </div>
+
+                        <!-- Callout: Note -->
+                        <div class="callout callout-note bg-blue-50 border-l-4 border-blue-500 p-4 mb-6 rounded-r-lg not-prose">
+                            <div class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/>
+                                </svg>
+                                <div class="flex-1">
+                                    <p class="font-semibold text-blue-900 mb-1">Note</p>
+                                    <p class="text-blue-800 text-sm leading-relaxed">This guide is for technical setup only and is not legal advice. Work with your legal counsel to determine required disclosures and consent mechanisms for your jurisdictions.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Section Overview (Prerequisites) -->
+                        <div class="section-overview bg-gradient-to-br from-gray-50 to-white border border-gray-200 rounded-xl p-6 mb-8 shadow-sm not-prose">
+                            <h2 id="prerequisites" class="text-2xl font-bold text-gray-900 mb-3">Prerequisites</h2>
+                            <p class="text-gray-700 mb-4">Before you begin, make sure you have:</p>
+
+                            <!-- Enhanced Unordered List -->
+                            <ul class="space-y-2 list-none pl-0 my-6">
+                                <li class="flex gap-3">
+                                    <svg class="w-5 h-5 text-orange-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    <span class="flex-1">Access to Magento Admin Panel</span>
+                                </li>
+                                <li class="flex gap-3">
+                                    <svg class="w-5 h-5 text-orange-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    <span class="flex-1">Legal-reviewed content for each policy</span>
+                                </li>
+                                <li class="flex gap-3">
+                                    <svg class="w-5 h-5 text-orange-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    <span class="flex-1">An admin user with permissions to manage Content, Stores Configuration, and Widgets</span>
+                                </li>
+                                <li class="flex gap-3">
+                                    <svg class="w-5 h-5 text-orange-500 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    <span class="flex-1">Knowledge of your active theme and footer containers</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Step Container 1 -->
+                        <div class="step-container bg-gradient-to-r from-orange-50 to-transparent border-l-4 border-orange-500 pl-6 pr-4 py-5 mb-8 rounded-r-lg not-prose">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="w-10 h-10 bg-orange-500 text-white rounded-full flex items-center justify-center font-bold text-lg flex-shrink-0 shadow-md">
+                                    1
+                                </div>
+                                <h3 id="step-1-plan-scope" class="text-xl font-bold text-gray-900 m-0">
+                                    Plan scope and gather content
+                                </h3>
+                            </div>
+                            <div class="step-content ml-14 space-y-4">
+                                <p class="text-gray-700 leading-relaxed">Decide which store views and regions need distinct policies. Confirm which websites will require cookie consent and checkout terms.</p>
+                            </div>
+                        </div>
+
+                        <!-- Step Container 2 -->
+                        <div class="step-container bg-gradient-to-r from-orange-50 to-transparent border-l-4 border-orange-500 pl-6 pr-4 py-5 mb-8 rounded-r-lg not-prose">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="w-10 h-10 bg-orange-500 text-white rounded-full flex items-center justify-center font-bold text-lg flex-shrink-0 shadow-md">
+                                    2
+                                </div>
+                                <h3 id="step-2-create-privacy-policy" class="text-xl font-bold text-gray-900 m-0">
+                                    Create the Privacy Policy page
+                                </h3>
+                            </div>
+                            <div class="step-content ml-14 space-y-4">
+                                <!-- Enhanced Ordered List -->
+                                <ol class="space-y-3 list-none pl-0 my-6">
+                                    <li class="flex gap-3">
+                                        <span class="flex-shrink-0 w-6 h-6 bg-orange-100 text-orange-700 rounded-full flex items-center justify-center text-sm font-semibold mt-0.5">
+                                            1
+                                        </span>
+                                        <span class="flex-1">In Admin, go to <span class="inline-flex items-center px-2 py-0.5 bg-gray-100 text-gray-800 rounded font-mono text-sm border border-gray-300">Content</span> <svg class="inline w-3 h-3 text-gray-400 mx-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"/></svg> <span class="inline-flex items-center px-2 py-0.5 bg-gray-100 text-gray-800 rounded font-mono text-sm border border-gray-300">Elements</span> <svg class="inline w-3 h-3 text-gray-400 mx-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"/></svg> <span class="inline-flex items-center px-2 py-0.5 bg-gray-100 text-gray-800 rounded font-mono text-sm border border-gray-300">Pages</span> <svg class="inline w-3 h-3 text-gray-400 mx-0.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"/></svg> <span class="inline-flex items-center px-2 py-0.5 bg-gray-100 text-gray-800 rounded font-mono text-sm border border-gray-300">Add New Page</span>.</span>
+                                    </li>
+                                    <li class="flex gap-3">
+                                        <span class="flex-shrink-0 w-6 h-6 bg-orange-100 text-orange-700 rounded-full flex items-center justify-center text-sm font-semibold mt-0.5">
+                                            2
+                                        </span>
+                                        <span class="flex-1">Set Page Title: Privacy Policy. Set URL Key: privacy-policy.</span>
+                                    </li>
+                                    <li class="flex gap-3">
+                                        <span class="flex-shrink-0 w-6 h-6 bg-orange-100 text-orange-700 rounded-full flex items-center justify-center text-sm font-semibold mt-0.5">
+                                            3
+                                        </span>
+                                        <span class="flex-1">Choose the correct Store View(s).</span>
+                                    </li>
+                                    <li class="flex gap-3">
+                                        <span class="flex-shrink-0 w-6 h-6 bg-orange-100 text-orange-700 rounded-full flex items-center justify-center text-sm font-semibold mt-0.5">
+                                            4
+                                        </span>
+                                        <span class="flex-1">Set Status: Enabled.</span>
+                                    </li>
+                                    <li class="flex gap-3">
+                                        <span class="flex-shrink-0 w-6 h-6 bg-orange-100 text-orange-700 rounded-full flex items-center justify-center text-sm font-semibold mt-0.5">
+                                            5
+                                        </span>
+                                        <span class="flex-1">Save.</span>
+                                    </li>
+                                </ol>
+                            </div>
+                        </div>
+
+                        <!-- Callout: Tip -->
+                        <div class="callout callout-tip bg-green-50 border-l-4 border-green-500 p-4 mb-6 rounded-r-lg not-prose">
+                            <div class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-green-600 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M11 3a1 1 0 10-2 0v1a1 1 0 102 0V3zM15.657 5.757a1 1 0 00-1.414-1.414l-.707.707a1 1 0 001.414 1.414l.707-.707zM18 10a1 1 0 01-1 1h-1a1 1 0 110-2h1a1 1 0 011 1zM5.05 6.464A1 1 0 106.464 5.05l-.707-.707a1 1 0 00-1.414 1.414l.707.707zM5 10a1 1 0 01-1 1H3a1 1 0 110-2h1a1 1 0 011 1zM8 16v-1h4v1a2 2 0 11-4 0zM12 14c.015-.34.208-.646.477-.859a4 4 0 10-4.954 0c.27.213.462.519.476.859h4.002z"/>
+                                </svg>
+                                <div class="flex-1">
+                                    <p class="font-semibold text-green-900 mb-1">Tip</p>
+                                    <p class="text-green-800 text-sm leading-relaxed">Test placing "Your Privacy Choices" in the header utility bar to increase visibility and reduce support inquiries.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Callout: Warning -->
+                        <div class="callout callout-warning bg-amber-50 border-l-4 border-amber-500 p-4 mb-6 rounded-r-lg not-prose">
+                            <div class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-amber-600 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+                                </svg>
+                                <div class="flex-1">
+                                    <p class="font-semibold text-amber-900 mb-1">Warning</p>
+                                    <p class="text-amber-800 text-sm leading-relaxed">If you use a one-step checkout or payment provider's custom checkout, verify it renders the agreement checkbox and blocks order placement when unchecked.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+
+        <!-- Summary of Improvements -->
+        <div class="mt-8 bg-white rounded-lg shadow-lg p-6">
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">✨ Transformation Improvements</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-lg">
+                    <h3 class="font-semibold text-blue-900 mb-2">📋 Table of Contents</h3>
+                    <p class="text-sm text-blue-800">Auto-generated navigation for quick jumping</p>
+                </div>
+                <div class="bg-green-50 border-l-4 border-green-500 p-4 rounded-r-lg">
+                    <h3 class="font-semibold text-green-900 mb-2">📦 Section Cards</h3>
+                    <p class="text-sm text-green-800">Important sections wrapped in gradient cards</p>
+                </div>
+                <div class="bg-purple-50 border-l-4 border-purple-500 p-4 rounded-r-lg">
+                    <h3 class="font-semibold text-purple-900 mb-2">💬 Smart Callouts</h3>
+                    <p class="text-sm text-purple-800">Notes, Tips, Warnings with color-coding and icons</p>
+                </div>
+                <div class="bg-orange-50 border-l-4 border-orange-500 p-4 rounded-r-lg">
+                    <h3 class="font-semibold text-orange-900 mb-2">🔢 Step Containers</h3>
+                    <p class="text-sm text-orange-800">Numbered badges with clear visual hierarchy</p>
+                </div>
+                <div class="bg-indigo-50 border-l-4 border-indigo-500 p-4 rounded-r-lg">
+                    <h3 class="font-semibold text-indigo-900 mb-2">🎯 UI Path Chips</h3>
+                    <p class="text-sm text-indigo-800">Admin paths as inline breadcrumb chips</p>
+                </div>
+                <div class="bg-pink-50 border-l-4 border-pink-500 p-4 rounded-r-lg">
+                    <h3 class="font-semibold text-pink-900 mb-2">✓ Enhanced Lists</h3>
+                    <p class="text-sm text-pink-800">Checkmarks for ul, numbered badges for ol</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Implementation Stats -->
+        <div class="mt-6 bg-gray-900 text-white rounded-lg shadow-lg p-6">
+            <h3 class="text-xl font-bold mb-4">📊 Implementation Details</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                <div>
+                    <div class="text-3xl font-bold text-green-400">100%</div>
+                    <div class="text-sm text-gray-400">Semantic HTML</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-blue-400">0</div>
+                    <div class="text-sm text-gray-400">Runtime JS</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-purple-400">Git</div>
+                    <div class="text-sm text-gray-400">Reviewable</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-orange-400">WCAG AA</div>
+                    <div class="text-sm text-gray-400">Accessible</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

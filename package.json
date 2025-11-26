@@ -1,0 +1,24 @@
+{
+  "name": "html-docs-transformer",
+  "version": "1.0.0",
+  "description": "Production-grade HTML transformer for AI-generated documentation - converts plain HTML to semantically structured, professionally styled pages with Tailwind CSS",
+  "type": "module",
+  "main": "transform.js",
+  "scripts": {
+    "transform": "node transform.js",
+    "test": "node transform.js test-page.html"
+  },
+  "keywords": [
+    "html",
+    "transformer",
+    "documentation",
+    "tailwind",
+    "semantic-html"
+  ],
+  "author": "Claude Code",
+  "license": "MIT",
+  "dependencies": {
+    "jsdom": "^24.0.0",
+    "prettier": "^3.2.0"
+  }
+}
